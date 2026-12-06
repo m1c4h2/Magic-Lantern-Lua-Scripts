@@ -26,6 +26,9 @@ I try to test all of these scripts extensively and remove any bugs before publis
 
 ## Scripts
 
+### [MagicLanternScripts](MagicLanternScripts)
+This is the folder that contains all of the scripts that came with magic lantern. I have edited some of the files to make games like [PONGPWER](PONGPWER.LUA) and I have taken thoes edited scripts out of this folder but I left the originals in.
+
 ### Photography
 
 | File Name | Description | Updated |
@@ -36,7 +39,7 @@ I try to test all of these scripts extensively and remove any bugs before publis
 
 | File Name | Description | Updated |
 | :--- | :--- | :---: |
-| *Coming soon* | | |
+| [PONGPWER](PONGPWER.LUA) |The built in pong game but better and with power ups|12/6/2026 |
 
 ### Other
 
