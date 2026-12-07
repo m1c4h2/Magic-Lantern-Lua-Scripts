@@ -39,10 +39,13 @@ This is the folder that contains all of the scripts that came with magic lantern
 
 | File Name | Description | Updated |
 | :--- | :--- | :---: |
-| [PONGPWER](PONGPWER.LUA) |The built in pong game but better and with power ups|12/6/2026 |
+| [PONGPWER](PONGPWER.LUA) |The built in pong game but better and with power ups|12/6/2026 will receive an update soon|
+|[Snake](snake.lua)|A snake game not complete|12/6/2026 planning on making it work|
 
 ### Other
 
 | File Name | Description | Updated |
 | :--- | :--- | :---: |
+|[RUBIK](RUBIK.LUA)|This is a rubik's cube timer to track and log stats|12/6/2026 planning on improving it soon|
+|[Metronome](MET.LUA)|A metronome|12/6/2026 planning on improving it soon|
 |*Coming soon*|||
